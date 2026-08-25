@@ -5,32 +5,20 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "CallHQ",
-    category: "Voice AI Calling Platform",
-    tools: "Voice AI, Calling Automation, CRM Integrations",
-    image: "/images/callhq.png",
-    link: "https://callhq.ai",
+    title: "FoodieRush",
+    category: "Full Stack Web Application",
+    tools:
+      "React.js, Vite, Node.js, Express.js, MongoDB, JWT, REST APIs, Cart & Checkout, Admin Dashboard",
+    image: "/images/foodierush.jpg",
+    link: "",
   },
   {
-    title: "Whatsapp Automation",
-    category: "WABA Application",
-    tools: "WhatsApp Business API, Workflow Automation, Notifications",
-    image: "/images/whatsapp.png",
-    link: "https://whatsapp.callhq.ai",
-  },
-  {
-    title: "Broki",
-    category: "Real Estate Platform for FnB Industry",
-    tools: "Property Discovery, Lead Management, Marketplace Workflows",
-    image: "/images/broki.png",
-    link: "https://broki.in",
-  },
-  {
-    title: "Orrdr.com",
-    category: "Ecommerce Platform and Mobile App",
-    tools: "Ecommerce, Mobile Experience, Order Management",
-    image: "/images/orrdr.png",
-    link: "https://orrdr.com",
+    title: "Vridhhi",
+    category: "Professional SARFAESI Case-Management Portal",
+    tools:
+      "React, Node.js, Express.js, MongoDB, Secure Login, SARFAESI Case Management, Document & Expense Tracking",
+    image: "/images/vridhhi.jpg",
+    link: "https://vridhhi-corporation-surat.vercel.app/",
   },
 ];
 

@@ -15,58 +15,56 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Co-Founder</h4>
-                <h5>CallHQ.ai</h5>
+                <h4>Full Stack Developer Trainee</h4>
+                <h5>Digitaltaks Tech LLP</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Building CallHQ.ai, a voice AI platform for
-              automating customer calls, support, and conversions.
+              Aug 2026 – Present. Hands-on full-stack development working with
+              modern JavaScript, React.js, Node.js, and database technologies to
+              build responsive web applications.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Adobe</h4>
-                <h5>6+ years · Noida</h5>
+                <h4>Web Developer Intern</h4>
+                <h5>ITHub Software Solutions</h5>
               </div>
-              <h3>2017–24</h3>
+              <h3>2026</h3>
             </div>
             <p>
-              Senior Lead Software Engineer (Feb 2024 – May 2024). Lead Software
-              Engineer (Feb 2021 – Feb 2024). Software Engineer II (Dec 2017 –
-              Feb 2021): internationalization, globalization, and localization for
-              Adobe Technical Communication Suite; functional and linguistic testing
-              strategy; in-house tooling; collaboration with product and engineering
-              for high-quality localized releases.
+              Jan 2026 – Mar 2026. Developed responsive user interfaces, integrated
+              web components, and worked with modern web technologies and frontend
+              frameworks.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Consultant</h4>
-                <h5>Genpact Headstrong </h5>
+                <h4>Bachelor of Computer Application</h4>
+                <h5>MKBU University, Bhavnagar</h5>
               </div>
-              <h3>2016–17</h3>
+              <h3>2023–26</h3>
             </div>
             <p>
-              Sep 2016 – Nov 2017. Developed and maintained WCF services consumed
-              by the UI; deployment support across environments; NUnit tests and
-              coverage; bug fixes from QA and users; database work.
+              Duration: 2023 – 2026 | CGPA: 7.27. Comprehensive coursework in
+              computer science, software development, database systems, and web
+              technologies.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Sf Engineer</h4>
-                <h5>Infogain</h5>
+                <h4>Higher Secondary School</h4>
+                <h5>Shree Sahajanand Gurukul, Akvada</h5>
               </div>
-              <h3>2013-16</h3>
+              <h3>2023</h3>
             </div>
             <p>
-              Software engineering across enterprise projects, contributing to
-              design, development, and delivery of business applications.
+              Completed in 2023 with 80% marks. Strong foundation in mathematics,
+              science, and computer concepts.
             </p>
           </div>
         </div>
